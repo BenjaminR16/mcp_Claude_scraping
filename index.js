@@ -12,8 +12,8 @@ const ai = new Ollama({
 // Función que envía un mapa de accesibilidad y una instrucción a una IA
 // para que devuelva únicamente el texto exacto del elemento solicitado.
 async function pensarSiguienteAccion(mapaWeb, objetivo) {
-    const agente = fs.readFileSync('agente.md', 'utf-8')
-    const prompt = agente.replace('${objetivo}', objetivo).replace('${mapaWeb}', mapaWeb)
+    const agente = fs.readFileSync('agente.md', 'utf-8') //leemos el markdown dode tiene el prompt
+    const prompt = agente.replace('${objetivo}', objetivo).replace('${mapaWeb}', mapaWeb) //aqui reemplazamos el texto con las variables pasandole el objetivo y el mapa
 
     process.stdout.write("🧠 Pensando... ");
 
@@ -66,11 +66,14 @@ async function orquestarAgenteScraping() {
         // 3. Envía el mapa a la IA para decidir qué elemento usar
         console.log("\n🤖 Pasando el control a la Inteligencia Artificial...");
 
+        //aqui le pasmos a la funcion el mapa y el objetivo
         const decisionIA = await pensarSiguienteAccion(
             textoExtraido,
             "Quiero guardar los datos en mi archivo data.txt."
         );
 
+        //  escribo lo que la ia decidio dentro del fichero data.txt 
+        //  en caso de que no encuentre el archivo lo crea gracias a la libreria fs
         fs.writeFileSync("data.txt", decisionIA, "utf-8");
 
         // console.log(`\n\n✅ La IA decidió que el objetivo es: [${decisionIA}]`);
