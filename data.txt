@@ -1,0 +1,101 @@
+**Package Summary – @react-three/fiber**
+
+---
+
+**General Information**
+- **Name:** @react-three/fiber  
+- **Current Version:** 9.6.1 (published 2 months ago)  
+- **License:** MIT  
+- **Keywords:** react, renderer, fiber, three, threejs  
+- **Description:** React renderer for three.js. It lets you build three‑js scenes declaratively with React components. All features of three‑js work without exception and without performance overhead.
+
+**Installation**
+- **Command:** `npm i @react-three/fiber`  
+- **Copy button:** “Copy install command line” (available on the page).
+
+**Repository & Homepage**
+- **Repository:** https://github.com/pmndrs/react-three-fiber  
+- **Homepage / Readme:** https://github.com/pmnedrs/react-three-fiber#readme  
+
+**Metrics**
+- **Weekly Downloads:** 3,296,581  
+- **Last Publish:** 2 months ago  
+
+**Readme Highlights**
+- **Limitations:** None – all Three.js features are supported.  
+- **Performance:** No overhead; components render outside React and can outperform pure Three.js at scale.  
+- **Updates:** Automatic compatibility with new Three.js releases (e.g., `<mesh />` ↔ `new THREE.Mesh()`).  
+- **Example Code (basic Box component):**  
+
+  ```js
+  import { createRoot } from 'react-dom/client'
+  import React, { useRef, useState } from 'react'
+  import { Canvas, useFrame } from '@react-three/fiber'
+
+  function Box(props) {
+    const ref = useRef()
+    const [hovered, hover] = useState(false)
+    const [clicked, click] = useState(false)
+
+    useFrame(() => (ref.current.rotation.x += 0.01))
+
+    return (
+      <mesh
+        {...props}
+        ref={ref}
+        scale={clicked ? 1.5 : 1}
+        onClick={() => click(!clicked)}
+        onPointerOver={() => hover(true)}
+        onPointerOut={() => hover(false)}
+      >
+        <boxGeometry args={[1, 1, 1]} />
+        <meshStandardMaterial color={hovered ? 'hotpink' : 'orange'} />
+      </mesh>
+    )
+  }
+
+  createRoot(document.getElementById('root')).render(
+    <Canvas>
+      <ambientLight />
+      <pointLight position={[10, 10, 10]} />
+      <Box position={[-1.2, 0, 0]} />
+      <Box position={[1.2, 0, 0]} />
+    </Canvas>
+  )
+  ```
+
+- **Documentation & Tutorials:** https://docs.pmnd.rs/react-three-fiber  
+- **Fundamentals:** Requires prior knowledge of React (especially hooks) and Three.js basics.  
+- **Learning Resources:** Links to React docs, Three.js docs, examples, API reference, and various community tutorials.
+
+**Ecosystem (Related Packages)**
+| Package | Description |
+|---------|-------------|
+| @react-three/gltfjsx | Turns GLTFs into JSX components |
+| @react-three/drei | Useful helpers for react‑three‑fiber |
+| @react-three/postprocessing | Post‑processing effects |
+| @react-three/flex | Flexbox layout for react‑three‑fiber |
+| @react-three/xr | VR/AR controllers & events |
+| @react-three/cannon | Physics‑based hooks |
+| @react-three/a11y | Accessibility helpers |
+| zustand | State management |
+| react-spring | Spring‑physics based animation |
+| react-use-gesture | Mouse/touch gestures |
+| leva | Quick GUI controls |
+
+**Contributing**
+- **How to Contribute:** Open issues, PRs, or donate via Open Collective or crypto (BTC: 36fuguTPxGCNnYZSRdgdh6Ea94brCAjMbH, ETH: 0x6E3f79Ea1d0dcedeb33D3fC6c34d2B1f156F2682).  
+
+**Community**
+- **Backers:** Listed on https://opencollective.com/react-three-fiber#backers  
+- **Contributors:** See GitHub contributors graph – many community members (e.g., wiledal, gsimone, giulioz, …).
+
+**Additional Tools & Links**
+- **Security Scan:** https://socket.dev/npm/package/%40react-three%2Ffiber  
+- **Bundle Size:** https://bundlephobia.com/package/%40react-three%2Ffiber  
+- **Package Health:** https://snyk.io/advisor/npm-package/%40react-three%2Ffiber  
+- **Dependency Graph:** https://npmgraph.js.org/?q=%40react-three%2Ffiber  
+
+---
+
+*All the above information can be copied into `data.txt` to preserve the package details.*

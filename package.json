@@ -1,0 +1,27 @@
+{
+  "name": "mcp_claude_scraping",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000m\u0000c\u0000p\u0000_\u0000C\u0000l\u0000a\u0000u\u0000d\u0000e\u0000_\u0000s\u0000c\u0000r\u0000a\u0000p\u0000i\u0000n\u0000g\u0000\r\u0000 \u0000",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BenjaminR16/mcp_Claude_scraping.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/BenjaminR16/mcp_Claude_scraping/issues"
+  },
+  "homepage": "https://github.com/BenjaminR16/mcp_Claude_scraping#readme",
+  "dependencies": {
+    "@cfworker/json-schema": "^4.1.1",
+    "@modelcontextprotocol/client": "^2.0.0-alpha.2",
+    "dotenv": "^17.4.2",
+    "ollama": "^0.6.3"
+  }
+}

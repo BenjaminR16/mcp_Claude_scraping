@@ -1,0 +1,557 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - banner [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e7]:
+          - text: "skip to:"
+          - link "skip to content" [ref=e8] [cursor=pointer]:
+            - /url: "#main"
+            - text: content
+          - link "skip to package search" [ref=e9] [cursor=pointer]:
+            - /url: "#search"
+            - text: package search
+          - link "skip to sign in" [ref=e10] [cursor=pointer]:
+            - /url: "#signin"
+            - text: sign in
+        - generic [ref=e11]:
+          - button "Light mode — click for dark" [ref=e12] [cursor=pointer]:
+            - img [ref=e13]
+          - navigation "Product Navigation" [ref=e15]:
+            - list [ref=e16]:
+              - listitem [ref=e17]:
+                - link "Pro" [ref=e18] [cursor=pointer]:
+                  - /url: /products/pro
+              - listitem [ref=e19]:
+                - link "Teams" [ref=e20] [cursor=pointer]:
+                  - /url: /products/teams
+              - listitem [ref=e21]:
+                - link "Pricing" [ref=e22] [cursor=pointer]:
+                  - /url: /products
+              - listitem [ref=e23]:
+                - link "Documentation" [ref=e24] [cursor=pointer]:
+                  - /url: https://docs.npmjs.com
+      - generic [ref=e26]:
+        - generic [ref=e27]: npm
+        - link "Npm" [ref=e29] [cursor=pointer]:
+          - /url: /
+          - img [ref=e30]
+        - generic [ref=e33]:
+          - generic [ref=e35]:
+            - img [ref=e37]
+            - combobox "Search packages" [ref=e43]
+          - button "Search" [ref=e45]
+        - generic [ref=e47]:
+          - link "Sign Up" [ref=e48] [cursor=pointer]:
+            - /url: /signup
+          - link "Sign In" [ref=e49] [cursor=pointer]:
+            - /url: /login
+    - main [ref=e50]:
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - heading "@react-three/fiber TypeScript icon, indicating that this package has built-in type declarations" [level=1] [ref=e53]:
+            - generic [ref=e54]: "@react-three/fiber"
+            - img "TypeScript icon, indicating that this package has built-in type declarations" [ref=e56]
+          - generic [ref=e57]: 9.6.1 •
+          - generic [ref=e58]: Public
+          - generic [ref=e59]:
+            - text: • Published
+            - time [ref=e60]: 2 months ago
+        - tablist [ref=e61]:
+          - tab "Readme" [selected] [ref=e62] [cursor=pointer]:
+            - generic [ref=e63]:
+              - img [ref=e64]
+              - text: Readme
+          - tab "Code Beta" [ref=e66] [cursor=pointer]:
+            - generic [ref=e67]:
+              - img [ref=e68]
+              - text: Code
+              - generic [ref=e71]: Beta
+          - tab "10 Dependencies" [ref=e72] [cursor=pointer]:
+            - generic [ref=e73]:
+              - img [ref=e74]
+              - text: 10 Dependencies
+          - tab "686 Dependents" [ref=e76] [cursor=pointer]:
+            - generic [ref=e77]:
+              - img [ref=e78]
+              - text: 686 Dependents
+          - tab "289 Versions" [ref=e80] [cursor=pointer]:
+            - generic [ref=e81]:
+              - img [ref=e82]
+              - text: 289 Versions
+        - generic [ref=e85]:
+          - tabpanel "Readme" [ref=e86]:
+            - article [ref=e88]:
+              - generic [ref=e89]:
+                - generic [ref=e90]:
+                  - heading "react-three-fiber" [level=1] [ref=e91]
+                  - 'link "Permalink: react-three-fiber" [ref=e92] [cursor=pointer]':
+                    - /url: "#react-three-fiber"
+                - paragraph [ref=e93]:
+                  - link "Version" [ref=e94] [cursor=pointer]:
+                    - /url: https://npmjs.com/package/@react-three/fiber
+                    - img "Version" [ref=e95]
+                  - link "Downloads" [ref=e96] [cursor=pointer]:
+                    - /url: https://npmjs.com/package/@react-three/fiber
+                    - img "Downloads" [ref=e97]
+                  - link "Twitter" [ref=e98] [cursor=pointer]:
+                    - /url: https://twitter.com/pmndrs
+                    - img "Twitter" [ref=e99]
+                  - link "Discord" [ref=e100] [cursor=pointer]:
+                    - /url: https://discord.gg/ZZjjNvJ
+                    - img "Discord" [ref=e101]
+                  - link "Open Collective" [ref=e102] [cursor=pointer]:
+                    - /url: https://opencollective.com/react-three-fiber
+                    - img "Open Collective" [ref=e103]
+                  - link "ETH" [ref=e104] [cursor=pointer]:
+                    - /url: https://blockchain.com/eth/address/0x6E3f79Ea1d0dcedeb33D3fC6c34d2B1f156F2682
+                    - img "ETH" [ref=e105]
+                  - link "BTC" [ref=e106] [cursor=pointer]:
+                    - /url: https://blockchain.com/btc/address/36fuguTPxGCNnYZSRdgdh6Ea94brCAjMbH
+                    - img "BTC" [ref=e107]
+                - paragraph [ref=e108]:
+                  - text: react-three-fiber is a
+                  - link "React renderer" [ref=e109] [cursor=pointer]:
+                    - /url: https://reactjs.org/docs/codebase-overview.html#renderers
+                  - text: for threejs.
+                - paragraph [ref=e110]: Build your scene declaratively with re-usable, self-contained components that react to state, are readily interactive and can participate in React's ecosystem.
+                - generic [ref=e112]: npm install three @react-three/fiber
+                - generic [ref=e113]:
+                  - heading "Does it have limitations?" [level=4] [ref=e114]
+                  - 'link "Permalink: Does it have limitations?" [ref=e115] [cursor=pointer]':
+                    - /url: "#does-it-have-limitations"
+                - paragraph [ref=e116]: None. Everything that works in Threejs will work here without exception.
+                - generic [ref=e117]:
+                  - heading "Is it slower than plain Threejs?" [level=4] [ref=e118]
+                  - 'link "Permalink: Is it slower than plain Threejs?" [ref=e119] [cursor=pointer]':
+                    - /url: "#is-it-slower-than-plain-threejs"
+                - paragraph [ref=e120]: No. There is no overhead. Components render outside of React. It outperforms Threejs in scale due to React's scheduling abilities.
+                - generic [ref=e121]:
+                  - heading "Can it keep up with frequent feature updates to Threejs?" [level=4] [ref=e122]
+                  - 'link "Permalink: Can it keep up with frequent feature updates to Threejs?" [ref=e123] [cursor=pointer]':
+                    - /url: "#can-it-keep-up-with-frequent-feature-updates-to-threejs"
+                - paragraph [ref=e124]:
+                  - text: "Yes. It merely expresses Threejs in JSX:"
+                  - code [ref=e125]: <mesh />
+                  - text: becomes
+                  - code [ref=e126]: new THREE.Mesh()
+                  - text: ", and that happens dynamically. If a new Threejs version adds, removes or changes features, it will be available to you instantly without depending on updates to this library."
+                - generic [ref=e127]:
+                  - heading "What does it look like?" [level=3] [ref=e128]
+                  - 'link "Permalink: What does it look like?" [ref=e129] [cursor=pointer]':
+                    - /url: "#what-does-it-look-like"
+                - table [ref=e130]:
+                  - rowgroup [ref=e131]:
+                    - row "Let's make a re-usable component that has its own state, reacts to user-input and participates in the render-loop. (live demo)." [ref=e132]:
+                      - cell "Let's make a re-usable component that has its own state, reacts to user-input and participates in the render-loop. (live demo)." [ref=e133]:
+                        - text: Let's make a re-usable component that has its own state, reacts to user-input and participates in the render-loop. (
+                        - link "live demo" [ref=e134] [cursor=pointer]:
+                          - /url: https://codesandbox.io/s/rrppl0y8l4?file=/src/App.js
+                        - text: ).
+                      - cell [ref=e135]:
+                        - link [ref=e136] [cursor=pointer]:
+                          - /url: https://codesandbox.io/s/rrppl0y8l4
+                          - img [ref=e137]
+                - generic [ref=e139]: "import { createRoot } from 'react-dom/client' import React, { useRef, useState } from 'react' import { Canvas, useFrame } from '@react-three/fiber' function Box(props) { // This reference gives us direct access to the THREE.Mesh object const ref = useRef() // Hold state for hovered and clicked events const [hovered, hover] = useState(false) const [clicked, click] = useState(false) // Subscribe this component to the render-loop, rotate the mesh every frame useFrame((state, delta) => (ref.current.rotation.x += delta)) // Return the view, these are regular Threejs elements expressed in JSX return ( <mesh {...props} ref={ref} scale={clicked ? 1.5 : 1} onClick={(event) => click(!clicked)} onPointerOver={(event) => hover(true)} onPointerOut={(event) => hover(false)}> <boxGeometry args={[1, 1, 1]} /> <meshStandardMaterial color={hovered ? 'hotpink' : 'orange'} /> </mesh> ) } createRoot(document.getElementById('root')).render( <Canvas> <ambientLight /> <pointLight position={[10, 10, 10]} /> <Box position={[-1.2, 0, 0]} /> <Box position={[1.2, 0, 0]} /> </Canvas>, )"
+                - group [ref=e140]:
+                  - generic "Show TypeScript example" [ref=e141]
+                - group [ref=e142]:
+                  - generic "Show React Native example" [ref=e143]
+                - separator [ref=e144]
+                - generic [ref=e145]:
+                  - heading "Documentation, tutorials, examples" [level=1] [ref=e146]
+                  - 'link "Permalink: Documentation, tutorials, examples" [ref=e147] [cursor=pointer]':
+                    - /url: "#documentation-tutorials-examples"
+                - paragraph [ref=e148]:
+                  - text: Visit
+                  - link "docs.pmnd.rs" [ref=e149] [cursor=pointer]:
+                    - /url: https://docs.pmnd.rs/react-three-fiber
+                - paragraph [ref=e150]:
+                  - link [ref=e151] [cursor=pointer]:
+                    - /url: https://docs.pmnd.rs/react-three-fiber
+                    - img [ref=e152]
+                - generic [ref=e153]:
+                  - heading "Fundamentals" [level=1] [ref=e154]
+                  - 'link "Permalink: Fundamentals" [ref=e155] [cursor=pointer]':
+                    - /url: "#fundamentals"
+                - paragraph [ref=e156]:
+                  - text: You need to be versed in both React and Threejs before rushing into this. If you are unsure about React consult the official
+                  - link "React docs" [ref=e157] [cursor=pointer]:
+                    - /url: https://react.dev/learn
+                  - text: ", especially"
+                  - link "the section about hooks" [ref=e158] [cursor=pointer]:
+                    - /url: https://react.dev/reference/react
+                  - text: ". As for Threejs, make sure you at least glance over the following links:"
+                - list [ref=e159]:
+                  - listitem [ref=e160]:
+                    - text: Make sure you have a
+                    - link "basic grasp of Threejs" [ref=e161] [cursor=pointer]:
+                      - /url: https://threejs.org/docs/index.html#manual/en/introduction/Creating-a-scene
+                    - text: . Keep that site open.
+                  - listitem [ref=e162]:
+                    - text: When you know what a scene is, a camera, mesh, geometry, material, fork the
+                    - link "demo above" [ref=e163] [cursor=pointer]:
+                      - /url: https://github.com/pmndrs/react-three-fiber#what-does-it-look-like
+                    - text: .
+                  - listitem [ref=e164]:
+                    - link "Look up" [ref=e165] [cursor=pointer]:
+                      - /url: https://threejs.org/docs/index.html#api/en/objects/Mesh
+                    - text: the JSX elements that you see (mesh, ambientLight, etc),
+                    - emphasis [ref=e166]: all
+                    - text: threejs exports are native to three-fiber.
+                  - listitem [ref=e167]:
+                    - text: Try changing some values, scroll through our
+                    - link "API" [ref=e168] [cursor=pointer]:
+                      - /url: https://docs.pmnd.rs/react-three-fiber/API
+                    - text: to see what the various settings and hooks do.
+                - paragraph [ref=e169]: "Some reading material:"
+                - list [ref=e170]:
+                  - listitem [ref=e171]:
+                    - link "Threejs-docs" [ref=e172] [cursor=pointer]:
+                      - /url: https://threejs.org/docs
+                  - listitem [ref=e173]:
+                    - link "Threejs-examples" [ref=e174] [cursor=pointer]:
+                      - /url: https://threejs.org/examples
+                  - listitem [ref=e175]:
+                    - link "Threejs-fundamentals" [ref=e176] [cursor=pointer]:
+                      - /url: https://threejs.org/manual/#en/fundamentals
+                  - listitem [ref=e177]:
+                    - link "three.js-journey" [ref=e178] [cursor=pointer]:
+                      - /url: https://threejs-journey.com
+                  - listitem [ref=e179]:
+                    - link "Discover Threejs" [ref=e180] [cursor=pointer]:
+                      - /url: https://discoverthreejs.com
+                  - listitem [ref=e181]:
+                    - link "Do's and don'ts" [ref=e182] [cursor=pointer]:
+                      - /url: https://discoverthreejs.com/tips-and-tricks
+                    - text: for performance and best practices
+                  - listitem [ref=e183]:
+                    - link "react-three-fiber alligator.io tutorial" [ref=e184] [cursor=pointer]:
+                      - /url: https://alligator.io/react/react-with-threejs
+                    - text: by
+                    - link "@dghez_" [ref=e185] [cursor=pointer]:
+                      - /url: https://twitter.com/dghez_
+                - generic [ref=e186]:
+                  - heading "Ecosystem" [level=1] [ref=e187]
+                  - 'link "Permalink: Ecosystem" [ref=e188] [cursor=pointer]':
+                    - /url: "#ecosystem"
+                - list [ref=e189]:
+                  - listitem [ref=e190]:
+                    - link "@react-three/gltfjsx" [ref=e191] [cursor=pointer]:
+                      - /url: https://github.com/pmndrs/gltfjsx
+                      - code [ref=e192]: "@react-three/gltfjsx"
+                    - text: – turns GLTFs into JSX components
+                  - listitem [ref=e193]:
+                    - link "@react-three/drei" [ref=e194] [cursor=pointer]:
+                      - /url: https://github.com/pmndrs/drei
+                      - code [ref=e195]: "@react-three/drei"
+                    - text: – useful helpers for react-three-fiber
+                  - listitem [ref=e196]:
+                    - link "@react-three/postprocessing" [ref=e197] [cursor=pointer]:
+                      - /url: https://github.com/pmndrs/react-postprocessing
+                      - code [ref=e198]: "@react-three/postprocessing"
+                    - text: – post-processing effects
+                  - listitem [ref=e199]:
+                    - link "@react-three/flex" [ref=e200] [cursor=pointer]:
+                      - /url: https://github.com/pmndrs/react-three-flex
+                      - code [ref=e201]: "@react-three/flex"
+                    - text: – flexbox for react-three-fiber
+                  - listitem [ref=e202]:
+                    - link "@react-three/xr" [ref=e203] [cursor=pointer]:
+                      - /url: https://github.com/pmndrs/react-xr
+                      - code [ref=e204]: "@react-three/xr"
+                    - text: – VR/AR controllers and events
+                  - listitem [ref=e205]:
+                    - link "@react-three/cannon" [ref=e206] [cursor=pointer]:
+                      - /url: https://github.com/pmndrs/use-cannon
+                      - code [ref=e207]: "@react-three/cannon"
+                    - text: – physics based hooks
+                  - listitem [ref=e208]:
+                    - link "@react-three/a11y" [ref=e209] [cursor=pointer]:
+                      - /url: https://github.com/pmndrs/react-three-a11y
+                      - code [ref=e210]: "@react-three/a11y"
+                    - text: – real a11y for your scene
+                  - listitem [ref=e211]:
+                    - link "zustand" [ref=e212] [cursor=pointer]:
+                      - /url: https://github.com/pmndrs/zustand
+                      - code [ref=e213]: zustand
+                    - text: – state management
+                  - listitem [ref=e214]:
+                    - link "react-spring" [ref=e215] [cursor=pointer]:
+                      - /url: https://github.com/pmndrs/react-spring
+                      - code [ref=e216]: react-spring
+                    - text: – a spring-physics-based animation library
+                  - listitem [ref=e217]:
+                    - link "react-use-gesture" [ref=e218] [cursor=pointer]:
+                      - /url: https://github.com/pmndrs/react-use-gesture
+                      - code [ref=e219]: react-use-gesture
+                    - text: – mouse/touch gestures
+                  - listitem [ref=e220]:
+                    - link "leva" [ref=e221] [cursor=pointer]:
+                      - /url: https://github.com/pmndrs/leva
+                      - code [ref=e222]: leva
+                    - text: – create GUI controls in seconds
+                - generic [ref=e223]:
+                  - heading "How to contribute" [level=1] [ref=e224]
+                  - 'link "Permalink: How to contribute" [ref=e225] [cursor=pointer]':
+                    - /url: "#how-to-contribute"
+                - paragraph [ref=e226]:
+                  - text: If you like this project, please consider helping out. All contributions are welcome as well as donations to
+                  - link "Opencollective" [ref=e227] [cursor=pointer]:
+                    - /url: https://opencollective.com/react-three-fiber
+                  - text: ", or in crypto"
+                  - code [ref=e228]: "BTC: 36fuguTPxGCNnYZSRdgdh6Ea94brCAjMbH"
+                  - text: ","
+                  - code [ref=e229]: "ETH: 0x6E3f79Ea1d0dcedeb33D3fC6c34d2B1f156F2682"
+                  - text: .
+                - generic [ref=e230]:
+                  - heading "Backers" [level=4] [ref=e231]
+                  - 'link "Permalink: Backers" [ref=e232] [cursor=pointer]':
+                    - /url: "#backers"
+                - paragraph [ref=e233]: Thank you to all our backers! 🙏
+                - link [ref=e234] [cursor=pointer]:
+                  - /url: https://opencollective.com/react-three-fiber#backers
+                  - img [ref=e235]
+                - generic [ref=e236]:
+                  - heading "Contributors" [level=4] [ref=e237]
+                  - 'link "Permalink: Contributors" [ref=e238] [cursor=pointer]':
+                    - /url: "#contributors"
+                - paragraph [ref=e239]: This project exists thanks to all the people who contribute.
+                - link [ref=e240] [cursor=pointer]:
+                  - /url: https://github.com/pmndrs/react-three-fiber/graphs/contributors
+                  - img [ref=e241]
+            - generic [ref=e242]:
+              - heading "Readme" [level=2] [ref=e243]
+              - heading "Keywords" [level=3] [ref=e244]
+              - list [ref=e245]:
+                - listitem [ref=e246]:
+                  - link "react" [ref=e247] [cursor=pointer]:
+                    - /url: /search?q=keywords:react
+                - listitem [ref=e248]:
+                  - link "renderer" [ref=e249] [cursor=pointer]:
+                    - /url: /search?q=keywords:renderer
+                - listitem [ref=e250]:
+                  - link "fiber" [ref=e251] [cursor=pointer]:
+                    - /url: /search?q=keywords:fiber
+                - listitem [ref=e252]:
+                  - link "three" [ref=e253] [cursor=pointer]:
+                    - /url: /search?q=keywords:three
+                - listitem [ref=e254]:
+                  - link "threejs" [ref=e255] [cursor=pointer]:
+                    - /url: /search?q=keywords:threejs
+          - tabpanel
+          - tabpanel
+          - tabpanel "10 Dependencies"
+          - tabpanel "686 Dependents"
+          - tabpanel "289 Versions"
+        - complementary "Package sidebar" [ref=e256]:
+          - heading "Package Sidebar" [level=2] [ref=e257]
+          - heading "Install" [level=3] [ref=e258]
+          - generic [ref=e259]:
+            - img
+            - paragraph [ref=e260]:
+              - generic [ref=e261]:
+                - code [ref=e262]: npm i @react-three/fiber
+                - button "Copy install command line" [ref=e263] [cursor=pointer]:
+                  - img
+          - generic [ref=e264]:
+            - heading "Repository" [level=3] [ref=e265]
+            - paragraph [ref=e266]:
+              - link "Repository github.com/pmndrs/react-three-fiber" [ref=e267] [cursor=pointer]:
+                - /url: https://github.com/pmndrs/react-three-fiber
+                - img [ref=e269]
+                - text: github.com/pmndrs/react-three-fiber
+          - generic [ref=e272]:
+            - heading "Homepage" [level=3] [ref=e273]
+            - paragraph [ref=e274]:
+              - link "Homepage github.com/pmndrs/react-three-fiber#readme" [ref=e275] [cursor=pointer]:
+                - /url: https://github.com/pmndrs/react-three-fiber#readme
+                - img [ref=e276]
+                - text: github.com/pmndrs/react-three-fiber#readme
+          - button "Showing weekly downloads" [ref=e278]:
+            - heading "Weekly Downloads" [level=3] [ref=e279]:
+              - img [ref=e280]
+              - text: Weekly Downloads
+            - generic [ref=e284]:
+              - img [ref=e285]
+              - paragraph [ref=e290]: 3.884.826
+          - generic [ref=e291]:
+            - heading "Version" [level=3] [ref=e292]
+            - paragraph [ref=e294]: 9.6.1
+          - generic [ref=e295]:
+            - heading "License" [level=3] [ref=e296]
+            - paragraph [ref=e297]: MIT
+          - generic [ref=e298]:
+            - heading "Last publish" [level=3] [ref=e299]
+            - paragraph [ref=e300]:
+              - time [ref=e301]: 2 months ago
+          - generic [ref=e302]:
+            - heading "Collaborators" [level=3] [ref=e303]
+            - list "Collaborators" [ref=e304]:
+              - listitem [ref=e305]:
+                - link "wiledal" [ref=e307] [cursor=pointer]:
+                  - /url: /~wiledal
+                  - img "wiledal" [ref=e308]
+              - listitem [ref=e309]:
+                - link "gsimone" [ref=e311] [cursor=pointer]:
+                  - /url: /~gsimone
+                  - img "gsimone" [ref=e312]
+              - listitem [ref=e313]:
+                - link "giulioz" [ref=e315] [cursor=pointer]:
+                  - /url: /~giulioz
+                  - img "giulioz" [ref=e316]
+              - listitem [ref=e317]:
+                - link "stephencorwin" [ref=e319] [cursor=pointer]:
+                  - /url: /~stephencorwin
+                  - img "stephencorwin" [ref=e320]
+              - listitem [ref=e321]:
+                - link "dropthebeatbro" [ref=e323] [cursor=pointer]:
+                  - /url: /~dropthebeatbro
+                  - img "dropthebeatbro" [ref=e324]
+              - listitem [ref=e325]:
+                - link "mlperego" [ref=e327] [cursor=pointer]:
+                  - /url: /~mlperego
+                  - img "mlperego" [ref=e328]
+              - listitem [ref=e329]:
+                - link "sniok" [ref=e331] [cursor=pointer]:
+                  - /url: /~sniok
+                  - img "sniok" [ref=e332]
+              - listitem [ref=e333]:
+                - link "iinfin" [ref=e335] [cursor=pointer]:
+                  - /url: /~iinfin
+                  - img "iinfin" [ref=e336]
+              - listitem [ref=e337]:
+                - link "codynova" [ref=e339] [cursor=pointer]:
+                  - /url: /~codynova
+                  - img "codynova" [ref=e340]
+              - listitem [ref=e341]:
+                - link "drcmda" [ref=e343] [cursor=pointer]:
+                  - /url: /~drcmda
+                  - img "drcmda" [ref=e344]
+              - listitem [ref=e345]:
+                - link "marcofugaro" [ref=e347] [cursor=pointer]:
+                  - /url: /~marcofugaro
+                  - img "marcofugaro" [ref=e348]
+              - listitem [ref=e349]:
+                - link "alaric.baraou" [ref=e351] [cursor=pointer]:
+                  - /url: /~alaric.baraou
+                  - img "alaric.baraou" [ref=e352]
+              - listitem [ref=e353]:
+                - link "tdfka_rick" [ref=e355] [cursor=pointer]:
+                  - /url: /~tdfka_rick
+                  - img "tdfka_rick" [ref=e356]
+              - listitem [ref=e357]:
+                - link "stockhuman" [ref=e359] [cursor=pointer]:
+                  - /url: /~stockhuman
+                  - img "stockhuman" [ref=e360]
+              - listitem [ref=e361]:
+                - link "unframework" [ref=e363] [cursor=pointer]:
+                  - /url: /~unframework
+                  - img "unframework" [ref=e364]
+              - listitem [ref=e365]:
+                - link "codyjasonbennett" [ref=e367] [cursor=pointer]:
+                  - /url: /~codyjasonbennett
+                  - img "codyjasonbennett" [ref=e368]
+              - listitem [ref=e369]:
+                - link "farazshaikh" [ref=e371] [cursor=pointer]:
+                  - /url: /~farazshaikh
+                  - img "farazshaikh" [ref=e372]
+              - listitem [ref=e373]:
+                - link "bjornstar" [ref=e375] [cursor=pointer]:
+                  - /url: /~bjornstar
+                  - img "bjornstar" [ref=e376]
+              - listitem [ref=e377]:
+                - link "joergjaeckel" [ref=e379] [cursor=pointer]:
+                  - /url: /~joergjaeckel
+                  - img "joergjaeckel" [ref=e380]
+              - listitem [ref=e381]:
+                - link "isaacmason" [ref=e383] [cursor=pointer]:
+                  - /url: /~isaacmason
+                  - img "isaacmason" [ref=e384]
+              - listitem [ref=e385]:
+                - link "nksaraf" [ref=e387] [cursor=pointer]:
+                  - /url: /~nksaraf
+                  - img "nksaraf" [ref=e388]
+              - listitem [ref=e389]:
+                - link "bela-bohlender" [ref=e391] [cursor=pointer]:
+                  - /url: /~bela-bohlender
+                  - img "bela-bohlender" [ref=e392]
+              - listitem [ref=e393]:
+                - link "krispyaa" [ref=e395] [cursor=pointer]:
+                  - /url: /~krispyaa
+                  - img "krispyaa" [ref=e396]
+          - generic [ref=e397]:
+            - link "Analyze security with Socket" [ref=e398] [cursor=pointer]:
+              - /url: https://socket.dev/npm/package/%40react-three%2Ffiber
+              - img [ref=e399]
+              - strong [ref=e401]: Analyze security
+              - text: with Socket
+            - link "Check bundle size" [ref=e402] [cursor=pointer]:
+              - /url: https://bundlephobia.com/package/%40react-three%2Ffiber
+              - img [ref=e403]
+              - strong [ref=e405]: Check bundle size
+            - link "View package health" [ref=e406] [cursor=pointer]:
+              - /url: https://snyk.io/advisor/npm-package/%40react-three%2Ffiber
+              - img [ref=e407]
+              - strong [ref=e409]: View package health
+            - link "Explore dependencies" [ref=e410] [cursor=pointer]:
+              - /url: https://npmgraph.js.org/?q=%40react-three%2Ffiber
+              - img [ref=e411]
+              - strong [ref=e413]: Explore dependencies
+          - link "Report malware" [ref=e415] [cursor=pointer]:
+            - /url: /support?inquire=security&security-inquire=malware&package=%40react-three%2Ffiber&version=9.6.1
+            - img [ref=e416]
+            - strong [ref=e418]: Report
+            - text: malware
+    - contentinfo [ref=e419]:
+      - heading "Footer" [level=2] [ref=e420]
+      - generic [ref=e421]:
+        - generic [ref=e422]:
+          - link "Visit npm GitHub page" [ref=e424] [cursor=pointer]:
+            - /url: https://github.com/npm
+            - img [ref=e425]
+          - link "GitHub" [ref=e429] [cursor=pointer]:
+            - /url: https://github.com
+            - img [ref=e430]
+        - generic [ref=e432]:
+          - heading "Support" [level=3] [ref=e433]
+          - list "Support" [ref=e434]:
+            - listitem [ref=e435]:
+              - link "Help" [ref=e436] [cursor=pointer]:
+                - /url: https://docs.npmjs.com
+            - listitem [ref=e437]:
+              - link "Advisories" [ref=e438] [cursor=pointer]:
+                - /url: https://github.com/advisories
+            - listitem [ref=e439]:
+              - link "Status" [ref=e440] [cursor=pointer]:
+                - /url: http://status.npmjs.org/
+            - listitem [ref=e441]:
+              - link "Contact npm" [ref=e442] [cursor=pointer]:
+                - /url: /support
+        - generic [ref=e443]:
+          - heading "Company" [level=3] [ref=e444]
+          - list "Company" [ref=e445]:
+            - listitem [ref=e446]:
+              - link "About" [ref=e447] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e448]:
+              - link "Blog" [ref=e449] [cursor=pointer]:
+                - /url: https://github.blog/tag/npm/
+            - listitem [ref=e450]:
+              - link "Press" [ref=e451] [cursor=pointer]:
+                - /url: /press
+        - generic [ref=e452]:
+          - heading "Terms & Policies" [level=3] [ref=e453]
+          - list "Terms & Policies" [ref=e454]:
+            - listitem [ref=e455]:
+              - link "Policies" [ref=e456] [cursor=pointer]:
+                - /url: /policies/
+            - listitem [ref=e457]:
+              - link "Terms of Use" [ref=e458] [cursor=pointer]:
+                - /url: /policies/terms
+            - listitem [ref=e459]:
+              - link "Code of Conduct" [ref=e460] [cursor=pointer]:
+                - /url: /policies/conduct
+            - listitem [ref=e461]:
+              - link "Privacy" [ref=e462] [cursor=pointer]:
+                - /url: /policies/privacy
+  - generic [ref=e464]: Viewing @react-three/fiber version 9.6.1
